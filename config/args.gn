@@ -1,0 +1,47 @@
+# GN args for the jsrt shared library (Windows x64).
+# Copied into %V8_SRC%\out\x64.release\args.gn by scripts\03-configure.bat
+# Intended for V8 refs/heads/15.2.100 (see config\env.bat).
+
+target_os = "win"
+target_cpu = "x64"
+
+is_official_build = true
+is_component_build = false
+chrome_pgo_phase = 0
+
+is_clang = true
+use_custom_libcxx = true
+
+v8_use_external_startup_data = false
+v8_enable_i18n_support = true
+icu_use_data_file = false
+
+v8_enable_sandbox = true
+v8_enable_pointer_compression = true
+v8_enable_pointer_compression_shared_cage = true
+v8_enable_external_code_space = true
+v8_enable_webassembly = true
+v8_enable_turbofan = true
+v8_enable_maglev = true
+v8_enable_sparkplug = true
+v8_enable_temporal_support = true
+v8_enable_lazy_source_positions = true
+v8_enable_system_instrumentation = true
+v8_enable_etw_stack_walking = true
+v8_win64_unwinding_info = true
+v8_enable_builtins_optimization = true
+
+v8_enable_gdbjit = false
+v8_enable_maglev_graph_printer = false
+
+dcheck_always_on = false
+v8_enable_v8_checks = false
+v8_enable_verify_heap = false
+v8_enable_test_features = false
+v8_enable_object_print = false
+v8_enable_disassembler = false
+
+symbol_level = 0
+treat_warnings_as_errors = false
+
+v8_custom_deps = "//custom_deps/jsrt"

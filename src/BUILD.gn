@@ -1,0 +1,22 @@
+# Installed to v8/custom_deps/jsrt/BUILD.gn by scripts/03-configure.bat
+shared_library("jsrt") {
+  output_name = "jsrt"
+
+  sources = [
+    "main.cpp",
+    "main.h",
+  ]
+
+  deps = [
+    "//:v8",
+    "//:v8_libplatform",
+  ]
+
+  defines = [ "JSRT_EXPORTS" ]
+
+  # Embedder code is not Chromium style-checked; drop the plugins that spam
+  # "chromium-style" warnings on V8 public headers.
+  if (is_clang) {
+    configs -= [ "//build/config/clang:find_bad_constructs" ]
+  }
+}
