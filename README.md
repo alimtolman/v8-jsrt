@@ -135,8 +135,8 @@ Edit `config\env.bat` (or set variables before running a script):
 |----------|---------|---------|
 | `JSRT_WORK` | `C:\jsrt-build` | Download + build workspace |
 | `V8_BRANCH` | `15.2.100` | Exact V8 version branch (`refs/heads/15.2.100`) |
-| `GIT_USER_NAME` | `Google Dev` | Used only if global `user.name` is unset |
-| `GIT_USER_EMAIL` | `v8-builder@localhost.localdomain` | Used only if global `user.email` is unset |
+| `GIT_USER_NAME` | `My Name` | Used only if global `user.name` is unset |
+| `GIT_USER_EMAIL` | `my-name@chromium.org` | Used only if global `user.email` is unset |
 
 GN flags live in `config\args.gn`. Library sources live in `src\`. Package version is `VERSION` (see `CHANGELOG.md`).
 
